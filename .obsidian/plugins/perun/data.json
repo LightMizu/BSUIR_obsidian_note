@@ -1,0 +1,8 @@
+{
+  "followObsidian": true,
+  "reuseTabs": true,
+  "storage": {
+    "circuitjs-next.settings.v2": "{\"themeId\":\"obsidian-dark\",\"euroResistors\":false,\"euroGates\":false,\"showOhm\":false,\"tidyPots\":true,\"conventionalCurrent\":true,\"junctionDots\":false,\"pausedDots\":true,\"realTimeReadout\":true,\"fields\":{\"charge\":false,\"magnetic\":false,\"emf\":false,\"energy\":false,\"energyFlow\":false,\"semiconductors\":false,\"heat\":false},\"wheelEdit\":true,\"wiresFollow\":true,\"spliceOnDrop\":true,\"smartGuides\":true,\"routeWires\":true,\"editAfterPlace\":false,\"quickPickBar\":true,\"quickPickWheel\":true,\"warnUnsaved\":true,\"valueSize\":0.875,\"textFont\":{\"family\":\"default\",\"bold\":false,\"italic\":false},\"language\":\"auto\"}",
+    "circuitjs-next/themes": "[]"
+  }
+}
